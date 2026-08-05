@@ -280,7 +280,7 @@ git clone https://github.com/deepakbathula7/cybercodeedulabs-interns.git
 ## 2. Navigate to the Project
 
 ```bash
-cd Command-Explainer
+cd cybercodeedulabs-interns/deepak-documentation/AI-Cybersecurity-Command-Explainer
 ```
 
 ---
@@ -361,80 +361,6 @@ The project includes unit tests for:
 - Command Service
 
 ---
-
-# Sample Commands
-
-## Local Knowledge Base Examples
-
-### Nmap
-
-```bash
-nmap -A scanme.nmap.org
-```
-
-Expected Source:
-
-```
-Local Knowledge Base
-```
-
----
-
-### SSH
-
-```bash
-ssh user@192.168.1.10
-```
-
-Expected Source:
-
-```
-Local Knowledge Base
-```
-
----
-
-### Tcpdump
-
-```bash
-tcpdump -i eth0
-```
-
-Expected Source:
-
-```
-Local Knowledge Base
-```
-
----
-
-### Netstat
-
-```bash
-netstat -tulnp
-```
-
-Expected Source:
-
-```
-Local Knowledge Base
-```
-
----
-
-## Gemini AI Example
-
-```bash
-hydra -L users.txt
-```
-
-Expected Source:
-
-```
-Gemini AI
-```
-
----
 # Design Decisions
 
 The application follows a modular architecture to improve maintainability and scalability.
@@ -466,30 +392,6 @@ Potential improvements include:
 
 ---
 
-# Acceptance Criteria
-
-This project satisfies the requirements of **DF-105 – AI Cybersecurity Command Explainer**.
-
-| Requirement | Status |
-|------------|--------|
-| Requirement Analysis | ✅ |
-| Modular Architecture | ✅ |
-| Python Implementation | ✅ |
-| Streamlit UI | ✅ |
-| Local Knowledge Base | ✅ |
-| Gemini AI Integration | ✅ |
-| AI Fallback | ✅ |
-| Command Parsing | ✅ |
-| Command Validation | ✅ |
-| MITRE ATT&CK Mapping | ✅ |
-| Defensive Guidance | ✅ |
-| Documentation | ✅ |
-| Unit Testing | ✅ |
-| Architecture Diagram | ✅ |
-| Sample Inputs/Outputs | ✅ |
-
----
-
 # Project Deliverables
 
 This repository includes:
@@ -507,8 +409,6 @@ This repository includes:
 ---
 
 
-# Author
+# Developed by
 
-**Deepak Bathula**
-
-AI Cybersecurity Command Explainer
+**Deepak Bathula** for CyberCodeEduLabs internship.
