@@ -1,0 +1,100 @@
+{
+  "nmap": {
+    "description": "Network Mapper used for network discovery and security auditing.",
+    "syntax": "nmap [options] target",
+    "flags": {
+      "-A": "Enable OS detection, version detection, script scanning, and traceroute.",
+      "-Pn": "Treat hosts as online without host discovery.",
+      "-sS": "Perform a TCP SYN stealth scan."
+    },
+    "expected_output": "Displays discovered hosts, open ports, running services, OS information, and scan results.",
+    "security_implications": "Can be used for reconnaissance by attackers or authorized penetration testers.",
+    "mitre": {
+      "tactic": "Reconnaissance",
+      "technique": "T1595 - Active Scanning"
+    },
+    "defensive_guidance": [
+      "Monitor network scans using IDS/IPS.",
+      "Restrict unnecessary open ports.",
+      "Enable firewall logging."
+    ],
+    "best_practices": [
+      "Scan only systems you are authorized to assess.",
+      "Avoid aggressive scans on production systems."
+    ]
+  },
+
+  "ssh": {
+    "description": "Secure Shell (SSH) is used for encrypted remote administration and secure command execution.",
+    "syntax": "ssh [user]@[target_host]",
+    "flags": {
+      "-p": "Specify a custom SSH port.",
+      "-i": "Specify a private key file for authentication."
+    },
+    "expected_output": "Creates an encrypted remote shell session after successful authentication.",
+    "security_implications": "Weak SSH credentials can allow unauthorized remote access.",
+    "mitre": {
+      "tactic": "Lateral Movement",
+      "technique": "T1021.004 - Remote Services: SSH"
+    },
+    "defensive_guidance": [
+      "Disable password authentication where possible.",
+      "Monitor SSH authentication logs.",
+      "Use MFA for remote access."
+    ],
+    "best_practices": [
+      "Use SSH keys instead of passwords.",
+      "Disable root login."
+    ]
+  },
+
+  "tcpdump": {
+    "description": "tcpdump is a packet analyzer used to capture and inspect network traffic.",
+    "syntax": "tcpdump [options] interface",
+    "flags": {
+      "-i": "Specify the network interface to capture traffic from.",
+      "-c": "Limit the number of captured packets."
+    },
+    "expected_output": "Displays captured packet information including source, destination, protocol, and ports.",
+    "security_implications": "Unauthorized packet capture can expose sensitive network information.",
+    "mitre": {
+      "tactic": "Collection",
+      "technique": "T1040 - Network Sniffing"
+    },
+    "defensive_guidance": [
+      "Restrict packet capture privileges.",
+      "Monitor unauthorized network analysis tools."
+    ],
+    "best_practices": [
+      "Capture only required traffic.",
+      "Use encryption to protect sensitive data."
+    ]
+  },
+
+  "netstat": {
+    "description": "netstat displays active network connections, listening ports, and network statistics.",
+    "syntax": "netstat [options]",
+    "flags": {
+      "-t": "Display TCP connections.",
+      "-u": "Display UDP connections.",
+      "-l": "Show listening ports.",
+      "-n": "Display addresses numerically.",
+      "-p": "Show process information."
+    },
+    "expected_output": "Shows active connections, listening services, ports, and associated processes.",
+    "security_implications": "Attackers may use netstat for network discovery after gaining access.",
+    "mitre": {
+      "tactic": "Discovery",
+      "technique": "T1049 - System Network Connections Discovery"
+    },
+    "defensive_guidance": [
+      "Monitor unexpected listening services.",
+      "Remove unnecessary network services.",
+      "Use endpoint monitoring tools."
+    ],
+    "best_practices": [
+      "Regularly audit open ports.",
+      "Disable unused services."
+    ]
+  }
+}
